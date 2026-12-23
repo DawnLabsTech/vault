@@ -4,6 +4,8 @@ Solana DeFi Vault - base-first yield optimization with conditional alpha.
 
 > Japanese version: [README.ja.md](./README.ja.md)
 
+> **Status: not in operation** (confirmed 2026-08-18). "Active" and "current" below describe the 2026-04 design.
+
 ## Architecture
 
 ```text
